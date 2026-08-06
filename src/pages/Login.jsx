@@ -45,8 +45,8 @@ export default function Login() {
         <div className="p-6 sm:p-10">
           {/* Logo & Subtitle */}
           <div className="flex flex-col items-center mb-8">
-            <div className="w-14 h-14 rounded-full bg-teal-500/15 flex items-center justify-center mb-3">
-              <Sprout className="text-teal-500 w-8 h-8" />
+            <div className="w-14 h-14 rounded-full bg-purple-500/15 flex items-center justify-center mb-3">
+              <Sprout className="text-purple-500 w-8 h-8" />
             </div>
             <h1 className="text-3xl font-extrabold text-brand-primary tracking-tight">
               Minicow
@@ -72,7 +72,7 @@ export default function Login() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="e.g. alex@minicow.com"
-                className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-teal-500 focus:border-teal-500 block p-3 outline-none"
+                className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-purple-500 focus:border-purple-500 block p-3 outline-none"
                 disabled={loading}
               />
             </div>
@@ -93,7 +93,7 @@ export default function Login() {
                   className={`w-full bg-brand-light border text-brand-primary text-sm rounded-lg block p-3 pr-10 outline-none transition-colors ${
                     error
                       ? "border-red-500 focus:ring-red-500 focus:border-red-500"
-                      : "border-brand-secondary focus:ring-teal-500 focus:border-teal-500"
+                      : "border-brand-secondary focus:ring-purple-500 focus:border-purple-500"
                   }`}
                   disabled={loading}
                 />
@@ -102,9 +102,9 @@ export default function Login() {
                   onClick={() => setShowPassword(!showPassword)}
                 >
                   {showPassword ? (
-                    <EyeOff size={18} className="text-brand-primary/40 hover:text-teal-500 transition-colors" />
+                    <EyeOff size={18} className="text-brand-primary/40 hover:text-purple-500 transition-colors" />
                   ) : (
-                    <Eye size={18} className="text-brand-primary/40 hover:text-teal-500 transition-colors" />
+                    <Eye size={18} className="text-brand-primary/40 hover:text-purple-500 transition-colors" />
                   )}
                 </div>
               </div>
@@ -113,7 +113,7 @@ export default function Login() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full flex items-center justify-center gap-2 bg-teal-500 hover:bg-teal-600 text-brand-light font-bold py-3 px-4 rounded-xl transition-colors mt-2 disabled:opacity-70"
+              className="w-full flex items-center justify-center gap-2 bg-purple-500 hover:bg-purple-600 text-brand-light font-bold py-3 px-4 rounded-xl transition-colors mt-2 disabled:opacity-70"
             >
               <Lock size={18} />
               {loading ? "Signing in..." : "Sign In"}

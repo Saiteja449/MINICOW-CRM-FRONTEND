@@ -147,7 +147,7 @@ export default function SalesPersonDetails() {
   const getTwStatusColorLocal = (statusName) => {
     switch (statusName?.toLowerCase()) {
       case "new":
-        return "bg-teal-500/10 text-teal-500 border border-teal-500/20";
+        return "bg-purple-500/10 text-purple-500 border border-purple-500/20";
       case "follow up":
         return "bg-orange-500/10 text-orange-500 border border-orange-500/20";
       case "converted":
@@ -210,7 +210,7 @@ export default function SalesPersonDetails() {
           </button>
           <button
             onClick={handleExport}
-            className="flex items-center gap-2 px-4 py-2 bg-teal-600 hover:bg-teal-700 text-brand-primary text-sm font-bold rounded-lg transition-colors"
+            className="flex items-center gap-2 px-4 py-2 bg-purple-600 hover:bg-purple-700 text-brand-primary text-sm font-bold rounded-lg transition-colors"
           >
             <Download className="w-4 h-4" /> Export
           </button>
@@ -287,7 +287,7 @@ export default function SalesPersonDetails() {
             onClick={() => setActiveTab(tab.name)}
             className={`flex items-center gap-2 px-4 py-3 text-sm font-bold whitespace-nowrap border-b-2 transition-colors ${
               activeTab === tab.name
-                ? "border-teal-500 text-teal-500"
+                ? "border-purple-500 text-purple-500"
                 : "border-transparent text-brand-primary/70 hover:text-brand-primary hover:border-brand-secondary"
             }`}
           >
@@ -295,7 +295,7 @@ export default function SalesPersonDetails() {
             <span
               className={`px-1.5 py-0.5 rounded text-[10px] ${
                 activeTab === tab.name
-                  ? "bg-teal-500/20 text-teal-500"
+                  ? "bg-purple-500/20 text-purple-500"
                   : "bg-brand-secondary/30 text-brand-primary/70"
               }`}
             >
@@ -348,7 +348,7 @@ export default function SalesPersonDetails() {
                     <td className="px-4 py-3">
                       <button
                         onClick={() => navigate(`/lead-details/${lead.id}`)}
-                        className="text-sm font-bold text-teal-400 hover:text-teal-300 hover:underline text-left"
+                        className="text-sm font-bold text-purple-400 hover:text-purple-300 hover:underline text-left"
                       >
                         {lead.name}
                       </button>
@@ -379,7 +379,7 @@ export default function SalesPersonDetails() {
                     <td className="px-4 py-3 text-right">
                       <button
                         onClick={() => navigate(`/lead-details/${lead.id}`)}
-                        className="p-1.5 text-teal-500 hover:text-teal-400 hover:bg-teal-500/10 rounded transition-colors"
+                        className="p-1.5 text-purple-500 hover:text-purple-400 hover:bg-purple-500/10 rounded transition-colors"
                         title="Open Detail"
                       >
                         <ExternalLink className="w-4 h-4" />

@@ -16,18 +16,18 @@ import { formatDate } from "../utils/helpers.js";
 const LeadCard = ({ lead, navigate }) => (
   <div
     onClick={() => navigate(`/lead-details/${lead.id}`)}
-    className="bg-brand-light border border-brand-secondary hover:border-teal-500/50 rounded-xl p-4 cursor-pointer transition-all hover:shadow-[0_0_15px_rgba(20,184,166,0.1)] group"
+    className="bg-brand-light border border-brand-secondary hover:border-purple-500/50 rounded-xl p-4 cursor-pointer transition-all hover:shadow-[0_0_15px_rgba(20,184,166,0.1)] group"
   >
     <div className="flex justify-between items-start mb-3">
       <div>
-        <h4 className="font-bold text-brand-primary group-hover:text-teal-500 transition-colors">
+        <h4 className="font-bold text-brand-primary group-hover:text-purple-500 transition-colors">
           {lead.name}
         </h4>
         <span className="text-xs font-medium text-brand-primary/70">
           {lead.service} • {lead.stage}
         </span>
       </div>
-      <ExternalLink className="text-brand-primary/50 group-hover:text-teal-500 w-4 h-4 transition-colors" />
+      <ExternalLink className="text-brand-primary/50 group-hover:text-purple-500 w-4 h-4 transition-colors" />
     </div>
 
     <div className="space-y-2 mt-4">
@@ -151,7 +151,7 @@ export default function DailyAgenda() {
       <div className="flex flex-wrap justify-between items-center gap-4">
         <div>
           <h1 className="text-2xl font-extrabold text-brand-primary tracking-tight flex items-center gap-3">
-            <CalendarDays className="text-teal-500" size={28} />
+            <CalendarDays className="text-purple-500" size={28} />
             My Daily Agenda
           </h1>
           <p className="text-sm text-brand-primary/70 mt-1">
@@ -187,7 +187,7 @@ export default function DailyAgenda() {
             onClick={() => setActiveTab(tab.name)}
             className={`flex items-center px-4 py-3 text-sm font-bold whitespace-nowrap border-b-2 transition-colors ${
               activeTab === tab.name
-                ? "border-teal-500 text-teal-500"
+                ? "border-purple-500 text-purple-500"
                 : "border-transparent text-brand-primary/70 hover:text-brand-primary hover:border-brand-secondary"
             }`}
           >
@@ -196,7 +196,7 @@ export default function DailyAgenda() {
             <span
               className={`ml-2 px-1.5 py-0.5 rounded text-[10px] ${
                 activeTab === tab.name
-                  ? "bg-teal-500/20 text-teal-500"
+                  ? "bg-purple-500/20 text-purple-500"
                   : "bg-brand-secondary/30 text-brand-primary/70"
               }`}
             >
@@ -247,9 +247,9 @@ export default function DailyAgenda() {
                     className="hover:bg-brand-secondary/10 cursor-pointer transition-colors group"
                   >
                     <td className="p-4">
-                      <div className="font-bold text-brand-primary group-hover:text-teal-500 transition-colors flex items-center gap-2">
+                      <div className="font-bold text-brand-primary group-hover:text-purple-500 transition-colors flex items-center gap-2">
                         {lead.name}
-                        <ExternalLink className="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-teal-500" />
+                        <ExternalLink className="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-purple-500" />
                       </div>
                     </td>
                     <td className="p-4">

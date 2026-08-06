@@ -88,7 +88,7 @@ export default function TestAI() {
       <div className="flex-1 flex flex-col bg-brand-light rounded-xl border border-brand-secondary overflow-hidden">
         <div className="p-4 border-b border-brand-secondary flex justify-between items-center bg-bg-main/50">
           <div className="flex items-center gap-2">
-            <Bot className="w-6 h-6 text-teal-500" />
+            <Bot className="w-6 h-6 text-purple-500" />
             <h2 className="text-lg font-bold text-brand-primary">
               AI Testing Interface
             </h2>
@@ -118,7 +118,7 @@ export default function TestAI() {
               <div
                 className={`max-w-[75%] rounded-2xl px-4 py-2 ${
                   msg.role === "user"
-                    ? "bg-teal-500 text-brand-light rounded-tr-sm"
+                    ? "bg-purple-500 text-brand-light rounded-tr-sm"
                     : "bg-bg-main border border-brand-secondary text-brand-primary rounded-tl-sm"
                 }`}
               >
@@ -147,13 +147,13 @@ export default function TestAI() {
               value={inputText}
               onChange={(e) => setInputText(e.target.value)}
               placeholder="Type a message to test AI..."
-              className="flex-1 bg-brand-light border border-brand-secondary rounded-lg px-4 py-2 text-brand-primary focus:outline-none focus:border-teal-500"
+              className="flex-1 bg-brand-light border border-brand-secondary rounded-lg px-4 py-2 text-brand-primary focus:outline-none focus:border-purple-500"
               disabled={loading}
             />
             <button
               type="submit"
               disabled={loading || !inputText.trim()}
-              className="bg-teal-500 text-brand-light px-4 py-2 rounded-lg font-medium hover:bg-teal-600 transition-colors disabled:opacity-50 flex items-center justify-center"
+              className="bg-purple-500 text-brand-light px-4 py-2 rounded-lg font-medium hover:bg-purple-600 transition-colors disabled:opacity-50 flex items-center justify-center"
             >
               <Send className="w-5 h-5" />
             </button>

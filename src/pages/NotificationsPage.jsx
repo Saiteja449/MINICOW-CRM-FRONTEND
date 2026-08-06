@@ -75,7 +75,7 @@ export default function NotificationsPage() {
             <li
               key={n.id}
               className={`flex items-start p-4 sm:p-5 transition-colors relative group ${
-                n.read ? "bg-brand-light" : "bg-teal-500/5"
+                n.read ? "bg-brand-light" : "bg-purple-500/5"
               }`}
             >
               {/* Visual Avatar */}
@@ -96,7 +96,7 @@ export default function NotificationsPage() {
                     {n.title}
                   </h3>
                   {!n.read && (
-                    <span className="px-1.5 py-0.5 rounded text-[10px] font-black tracking-wider bg-teal-500 text-brand-light">
+                    <span className="px-1.5 py-0.5 rounded text-[10px] font-black tracking-wider bg-purple-500 text-brand-light">
                       NEW
                     </span>
                   )}
@@ -148,7 +148,7 @@ export default function NotificationsPage() {
           <div className="p-4 sm:p-5 border-t border-brand-secondary bg-brand-light/50 flex justify-center">
             <button
               onClick={loadMore}
-              className="px-6 py-2.5 bg-teal-500 hover:bg-teal-600 text-white text-sm font-bold rounded-lg transition-colors shadow-sm"
+              className="px-6 py-2.5 bg-purple-500 hover:bg-purple-600 text-white text-sm font-bold rounded-lg transition-colors shadow-sm"
             >
               Load Older Notifications
             </button>

@@ -68,7 +68,7 @@ function TemplateCard({ template, onEdit, onDelete }) {
           </span>
           <button
             onClick={() => onEdit(template)}
-            className="p-1 text-brand-primary/50 hover:text-teal-500 hover:bg-teal-500/10 rounded transition-colors"
+            className="p-1 text-brand-primary/50 hover:text-purple-500 hover:bg-purple-500/10 rounded transition-colors"
             title="Edit template"
           >
             <Edit2 size={14} />
@@ -369,7 +369,7 @@ export default function TeamPerformance() {
           </p>
           <button
             onClick={() => navigate("/dashboard")}
-            className="bg-teal-500 hover:bg-teal-600 text-brand-light font-bold py-2.5 px-6 rounded-lg transition-colors"
+            className="bg-purple-500 hover:bg-purple-600 text-brand-light font-bold py-2.5 px-6 rounded-lg transition-colors"
           >
             Go to Dashboard
           </button>
@@ -408,7 +408,7 @@ export default function TeamPerformance() {
           {pageTab === "templates" && (
             <button
               onClick={openNewTemplate}
-              className="flex items-center gap-2 bg-teal-600 hover:bg-teal-700 text-white font-bold py-2.5 px-5 rounded-xl transition-colors text-sm"
+              className="flex items-center gap-2 bg-purple-600 hover:bg-purple-700 text-white font-bold py-2.5 px-5 rounded-xl transition-colors text-sm"
             >
               <Plus size={18} />
               New Template
@@ -423,7 +423,7 @@ export default function TeamPerformance() {
           onClick={() => setPageTab("performance")}
           className={`flex items-center gap-2 px-5 py-2.5 text-sm font-bold border-b-2 transition-colors ${
             pageTab === "performance"
-              ? "border-teal-500 text-teal-500"
+              ? "border-purple-500 text-purple-500"
               : "border-transparent text-brand-primary/60 hover:text-brand-primary"
           }`}
         >
@@ -434,14 +434,14 @@ export default function TeamPerformance() {
           onClick={() => setPageTab("templates")}
           className={`flex items-center gap-2 px-5 py-2.5 text-sm font-bold border-b-2 transition-colors ${
             pageTab === "templates"
-              ? "border-teal-500 text-teal-500"
+              ? "border-purple-500 text-purple-500"
               : "border-transparent text-brand-primary/60 hover:text-brand-primary"
           }`}
         >
           <LayoutTemplate size={16} />
           Target Templates
           {templates.length > 0 && (
-            <span className="ml-1 px-1.5 py-0.5 rounded text-[10px] bg-teal-500/20 text-teal-500">
+            <span className="ml-1 px-1.5 py-0.5 rounded text-[10px] bg-purple-500/20 text-purple-500">
               {templates.length}
             </span>
           )}
@@ -640,7 +640,7 @@ export default function TeamPerformance() {
                         ) : null}
                       </td>
                       <td className="py-3 px-4">
-                        <span className="font-bold text-teal-500">
+                        <span className="font-bold text-purple-500">
                           {p.conversionRate}%
                         </span>
                       </td>
@@ -689,7 +689,7 @@ export default function TeamPerformance() {
                                 `/salesperson/${encodeURIComponent(p.name)}`,
                               )
                             }
-                            className="p-1.5 text-brand-primary/70 hover:text-teal-500 hover:bg-teal-500/10 rounded-lg transition-colors"
+                            className="p-1.5 text-brand-primary/70 hover:text-purple-500 hover:bg-purple-500/10 rounded-lg transition-colors"
                             title="View Representative Details"
                           >
                             <Eye size={18} />
@@ -761,7 +761,7 @@ export default function TeamPerformance() {
               </p>
               <button
                 onClick={openNewTemplate}
-                className="inline-flex items-center gap-2 bg-teal-600 hover:bg-teal-700 text-white font-bold py-2 px-5 rounded-xl transition-colors text-sm"
+                className="inline-flex items-center gap-2 bg-purple-600 hover:bg-purple-700 text-white font-bold py-2 px-5 rounded-xl transition-colors text-sm"
               >
                 <Plus size={16} />
                 Create First Template
@@ -822,7 +822,7 @@ export default function TeamPerformance() {
                       setTplForm({ ...tplForm, categoryName: e.target.value })
                     }
                     placeholder="e.g. Miniature Cow Sales"
-                    className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-2 focus:outline-none focus:border-teal-500"
+                    className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-2 focus:outline-none focus:border-purple-500"
                     required
                   />
                 </div>
@@ -837,7 +837,7 @@ export default function TeamPerformance() {
                       setTplForm({ ...tplForm, type: e.target.value })
                     }
                     placeholder="e.g. Core Service, Recurring"
-                    className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-2 focus:outline-none focus:border-teal-500"
+                    className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-2 focus:outline-none focus:border-purple-500"
                   />
                 </div>
                 <div className="md:col-span-2">
@@ -851,7 +851,7 @@ export default function TeamPerformance() {
                       setTplForm({ ...tplForm, description: e.target.value })
                     }
                     placeholder="e.g. Nano cows, feeding, housing, etc."
-                    className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-2 focus:outline-none focus:border-teal-500"
+                    className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-2 focus:outline-none focus:border-purple-500"
                   />
                 </div>
               </div>
@@ -890,7 +890,7 @@ export default function TeamPerformance() {
                 type="submit"
                 form="tpl-form"
                 disabled={tplSaving}
-                className="px-5 py-2 bg-teal-600 hover:bg-teal-700 text-white text-sm font-bold rounded-lg transition-colors disabled:opacity-60"
+                className="px-5 py-2 bg-purple-600 hover:bg-purple-700 text-white text-sm font-bold rounded-lg transition-colors disabled:opacity-60"
               >
                 {tplSaving
                   ? "Saving…"
@@ -946,7 +946,7 @@ export default function TeamPerformance() {
                     type="month"
                     value={assignMonth}
                     onChange={(e) => setAssignMonth(e.target.value)}
-                    className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-2 focus:outline-none focus:border-teal-500"
+                    className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-2 focus:outline-none focus:border-purple-500"
                   />
                 </div>
 
@@ -957,7 +957,7 @@ export default function TeamPerformance() {
                   <select
                     value={assignTemplateId}
                     onChange={(e) => setAssignTemplateId(e.target.value)}
-                    className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-2 focus:outline-none focus:border-teal-500"
+                    className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-2 focus:outline-none focus:border-purple-500"
                   >
                     <option value="">Select a template…</option>
                     {templates.map((t) => (
@@ -1006,7 +1006,7 @@ export default function TeamPerformance() {
                                 )
                               }
                               placeholder="e.g. 120"
-                              className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-1.5 focus:outline-none focus:border-teal-500"
+                              className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-1.5 focus:outline-none focus:border-purple-500"
                             />
                           </div>
                           <div>
@@ -1026,7 +1026,7 @@ export default function TeamPerformance() {
                                 )
                               }
                               placeholder="e.g. 40"
-                              className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-1.5 focus:outline-none focus:border-teal-500"
+                              className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-1.5 focus:outline-none focus:border-purple-500"
                             />
                           </div>
                         </div>
@@ -1066,7 +1066,7 @@ export default function TeamPerformance() {
                                 )
                               }
                               placeholder="e.g. 200"
-                              className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-1.5 focus:outline-none focus:border-teal-500"
+                              className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-1.5 focus:outline-none focus:border-purple-500"
                             />
                           </div>
                           <div>
@@ -1086,7 +1086,7 @@ export default function TeamPerformance() {
                                 )
                               }
                               placeholder="e.g. 60"
-                              className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-1.5 focus:outline-none focus:border-teal-500"
+                              className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-1.5 focus:outline-none focus:border-purple-500"
                             />
                           </div>
                         </div>
@@ -1126,7 +1126,7 @@ export default function TeamPerformance() {
                                 )
                               }
                               placeholder="e.g. 250"
-                              className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-1.5 focus:outline-none focus:border-teal-500"
+                              className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-1.5 focus:outline-none focus:border-purple-500"
                             />
                           </div>
                           <div>
@@ -1146,7 +1146,7 @@ export default function TeamPerformance() {
                                 )
                               }
                               placeholder="e.g. 75"
-                              className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-1.5 focus:outline-none focus:border-teal-500"
+                              className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg px-3 py-1.5 focus:outline-none focus:border-purple-500"
                             />
                           </div>
                         </div>
@@ -1213,7 +1213,7 @@ export default function TeamPerformance() {
                   value={newName}
                   onChange={(e) => setNewName(e.target.value)}
                   placeholder="e.g. Rachel Green"
-                  className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-teal-500 focus:border-teal-500 block p-2.5 outline-none"
+                  className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-purple-500 focus:border-purple-500 block p-2.5 outline-none"
                   required
                 />
               </div>
@@ -1226,7 +1226,7 @@ export default function TeamPerformance() {
                   value={newEmail}
                   onChange={(e) => setNewEmail(e.target.value)}
                   placeholder="e.g. rachel@minicow.com"
-                  className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-teal-500 focus:border-teal-500 block p-2.5 outline-none"
+                  className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-purple-500 focus:border-purple-500 block p-2.5 outline-none"
                   required
                 />
               </div>
@@ -1239,7 +1239,7 @@ export default function TeamPerformance() {
                   value={newPassword}
                   onChange={(e) => setNewPassword(e.target.value)}
                   placeholder="Enter a secure password"
-                  className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-teal-500 focus:border-teal-500 block p-2.5 outline-none"
+                  className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-purple-500 focus:border-purple-500 block p-2.5 outline-none"
                   required
                 />
               </div>
@@ -1252,7 +1252,7 @@ export default function TeamPerformance() {
                   value={confirmPassword}
                   onChange={(e) => setConfirmPassword(e.target.value)}
                   placeholder="Confirm the password"
-                  className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-teal-500 focus:border-teal-500 block p-2.5 outline-none"
+                  className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-purple-500 focus:border-purple-500 block p-2.5 outline-none"
                   required
                 />
               </div>

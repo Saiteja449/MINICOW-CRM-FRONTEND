@@ -31,7 +31,7 @@ export default function Header({ handleDrawerToggle, onQuickAddLead }) {
         <div className="flex items-center gap-2 sm:gap-4">
           <button
             type="button"
-            className="md:hidden p-2 -ml-2 text-text-secondary hover:text-text-primary rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500"
+            className="md:hidden p-2 -ml-2 text-text-secondary hover:text-text-primary rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500"
             onClick={handleDrawerToggle}
             aria-label="open drawer"
           >
@@ -50,7 +50,7 @@ export default function Header({ handleDrawerToggle, onQuickAddLead }) {
               <button
                 type="button"
                 onClick={onQuickAddLead}
-                className="hidden sm:flex items-center gap-2 bg-teal-500 hover:bg-teal-600 text-brand-light font-bold py-2 px-4 rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-teal-500 focus:ring-offset-2 focus:ring-offset-brand-light"
+                className="hidden sm:flex items-center gap-2 bg-purple-500 hover:bg-purple-600 text-brand-light font-bold py-2 px-4 rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-offset-2 focus:ring-offset-brand-light"
               >
                 <Plus className="w-4 h-4" />
                 New Lead
@@ -58,7 +58,7 @@ export default function Header({ handleDrawerToggle, onQuickAddLead }) {
               <button
                 type="button"
                 onClick={onQuickAddLead}
-                className="sm:hidden flex items-center justify-center bg-teal-500 hover:bg-teal-600 text-brand-light rounded-full w-9 h-9 transition-colors focus:outline-none focus:ring-2 focus:ring-teal-500"
+                className="sm:hidden flex items-center justify-center bg-purple-500 hover:bg-purple-600 text-brand-light rounded-full w-9 h-9 transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500"
                 aria-label="New Lead"
               >
                 <Plus className="w-5 h-5" />
@@ -74,7 +74,7 @@ export default function Header({ handleDrawerToggle, onQuickAddLead }) {
             type="button"
             title="View System Notifications"
             onClick={() => navigate("/notifications")}
-            className="relative p-2 rounded-lg bg-bg-card border border-border-main hover:bg-bg-secondary/30 transition-colors text-text-secondary hover:text-text-primary focus:outline-none focus:ring-2 focus:ring-teal-500"
+            className="relative p-2 rounded-lg bg-bg-card border border-border-main hover:bg-bg-secondary/30 transition-colors text-text-secondary hover:text-text-primary focus:outline-none focus:ring-2 focus:ring-purple-500"
           >
             <Bell className="w-5 h-5" />
             {unreadCount > 0 && (

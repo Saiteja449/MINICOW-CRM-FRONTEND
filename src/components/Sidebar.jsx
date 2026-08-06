@@ -77,7 +77,7 @@ export default function Sidebar({ mobileOpen, handleDrawerToggle }) {
     <div className="flex flex-col h-full bg-brand-light text-brand-primary overflow-y-auto">
       {/* Brand Section */}
       <div className="p-5 flex items-center gap-3">
-        <Sprout className="w-8 h-8 text-teal-500" />
+        <Sprout className="w-8 h-8 text-purple-500" />
         <div>
           <h2 className="text-xl font-bold text-brand-primary tracking-tight">
             Minicow
@@ -93,14 +93,14 @@ export default function Sidebar({ mobileOpen, handleDrawerToggle }) {
       {/* User Section */}
       {currentUser && (
         <div className="p-4 flex items-center gap-3 bg-brand-light">
-          <div className="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center font-bold text-brand-light shrink-0">
+          <div className="w-10 h-10 rounded-full bg-purple-500 flex items-center justify-center font-bold text-brand-light shrink-0">
             {currentUser.avatar}
           </div>
           <div className="overflow-hidden">
             <div className="text-sm font-semibold truncate text-brand-primary">
               {currentUser.name}
             </div>
-            <div className="text-xs font-medium text-teal-500 truncate">
+            <div className="text-xs font-medium text-purple-500 truncate">
               {currentUser.role}
             </div>
           </div>
@@ -125,7 +125,7 @@ export default function Sidebar({ mobileOpen, handleDrawerToggle }) {
                   onClick={() => handleNav(item.path)}
                   className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-lg transition-colors border ${
                     isActive
-                      ? "bg-brand-light text-teal-500 border-brand-secondary"
+                      ? "bg-brand-light text-purple-500 border-brand-secondary"
                       : "bg-transparent text-brand-primary/70 border-transparent hover:bg-brand-light hover:text-brand-primary"
                   }`}
                 >

@@ -376,7 +376,7 @@ export default function LeadDetails() {
                   state: { selectLeadId: currentLead.id },
                 })
               }
-              className="px-2.5 py-1 bg-teal-500/10 hover:bg-teal-500/20 text-teal-600 border border-teal-500/30 rounded-md text-xs font-bold transition-all flex items-center gap-1 cursor-pointer"
+              className="px-2.5 py-1 bg-purple-500/10 hover:bg-purple-500/20 text-purple-600 border border-purple-500/30 rounded-md text-xs font-bold transition-all flex items-center gap-1 cursor-pointer"
             >
               <MessageSquare size={14} />
               Open WhatsApp Chat
@@ -418,7 +418,7 @@ export default function LeadDetails() {
                   <select
                     value={currentLead.assignedTo || ""}
                     onChange={handleAssigneeChange}
-                    className="bg-brand-light border border-brand-secondary text-sm font-semibold text-brand-primary rounded px-2 py-1 focus:outline-none focus:border-teal-500 cursor-pointer w-full max-w-[200px]"
+                    className="bg-brand-light border border-brand-secondary text-sm font-semibold text-brand-primary rounded px-2 py-1 focus:outline-none focus:border-purple-500 cursor-pointer w-full max-w-[200px]"
                   >
                     <option value="">Unassigned</option>
                     {allUsers.map((u) => (
@@ -506,12 +506,12 @@ export default function LeadDetails() {
           currentLead.aiQualification?.city ||
           currentLead.aiQualification?.intent ||
           currentLead.aiQualification?.budget) && (
-          <div className="bg-brand-light border border-teal-500/30 rounded-xl shadow-sm overflow-hidden mb-6">
-            <div className="p-4 border-b border-teal-500/20 bg-teal-500/5">
+          <div className="bg-brand-light border border-purple-500/30 rounded-xl shadow-sm overflow-hidden mb-6">
+            <div className="p-4 border-b border-purple-500/20 bg-purple-500/5">
               <div className="flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-teal-500 animate-pulse"></span>
-                <h3 className="font-bold text-teal-600">AI Captured Details</h3>
-                <span className="ml-auto text-xs font-semibold px-2 py-0.5 rounded bg-teal-500/10 text-teal-600">
+                <span className="w-2 h-2 rounded-full bg-purple-500 animate-pulse"></span>
+                <h3 className="font-bold text-purple-600">AI Captured Details</h3>
+                <span className="ml-auto text-xs font-semibold px-2 py-0.5 rounded bg-purple-500/10 text-purple-600">
                   Auto-extracted
                 </span>
               </div>
@@ -765,7 +765,7 @@ export default function LeadDetails() {
                         }
                         className="peer sr-only"
                       />
-                      <div className="w-5 h-5 border-2 border-brand-secondary rounded bg-brand-light peer-checked:bg-teal-500 peer-checked:border-teal-500 transition-colors flex items-center justify-center">
+                      <div className="w-5 h-5 border-2 border-brand-secondary rounded bg-brand-light peer-checked:bg-purple-500 peer-checked:border-purple-500 transition-colors flex items-center justify-center">
                         <CheckCircle
                           className="w-3.5 h-3.5 text-brand-light opacity-0 peer-checked:opacity-100"
                           strokeWidth={3}
@@ -794,7 +794,7 @@ export default function LeadDetails() {
                 <div className="sm:col-span-2 lg:col-span-3 pt-2">
                   <button
                     type="submit"
-                    className="w-full bg-teal-500 hover:bg-teal-600 text-brand-light font-bold py-2.5 px-4 rounded-lg transition-colors"
+                    className="w-full bg-purple-500 hover:bg-purple-600 text-brand-light font-bold py-2.5 px-4 rounded-lg transition-colors"
                   >
                     Submit Update
                   </button>
@@ -806,10 +806,10 @@ export default function LeadDetails() {
 
         {/* 4. Upcoming Followups schedule */}
         {true && (
-          <div className="bg-brand-light border border-teal-500/30 rounded-xl overflow-hidden shadow-sm">
+          <div className="bg-brand-light border border-purple-500/30 rounded-xl overflow-hidden shadow-sm">
             <div className="p-5">
               <div className="flex justify-between items-center mb-5">
-                <h3 className="font-bold text-teal-500">
+                <h3 className="font-bold text-purple-500">
                   Follow-Up History & Communications Logs
                 </h3>
               </div>
@@ -853,7 +853,7 @@ export default function LeadDetails() {
                               <span className="block text-[10px] font-bold text-brand-primary/70 uppercase tracking-wider">
                                 Scheduled {f.type}
                               </span>
-                              <span className="text-xs font-bold text-teal-600 bg-teal-500/10 px-2 py-1 rounded">
+                              <span className="text-xs font-bold text-purple-600 bg-purple-500/10 px-2 py-1 rounded">
                                 {formatDate(f.scheduledDate)}{" "}
                                 {f.scheduledTime ? `• ${f.scheduledTime}` : ""}
                               </span>
@@ -879,7 +879,7 @@ export default function LeadDetails() {
 
                         <hr className="border-brand-secondary mb-3" />
 
-                        <div className="text-xs font-bold text-teal-500 flex items-center gap-1.5">
+                        <div className="text-xs font-bold text-purple-500 flex items-center gap-1.5">
                           <User size={12} />
                           {f.isFollowup ? "Followed up by" : "Logged by"}:{" "}
                           {f.author}
@@ -925,7 +925,7 @@ export default function LeadDetails() {
                     onChange={(e) =>
                       setNewFw({ ...newFw, type: e.target.value })
                     }
-                    className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-teal-500 focus:border-teal-500 block p-2.5 outline-none"
+                    className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-purple-500 focus:border-purple-500 block p-2.5 outline-none"
                   >
                     <option value="Call">Call</option>
                     <option value="WhatsApp">WhatsApp Message</option>
@@ -960,7 +960,7 @@ export default function LeadDetails() {
                       onChange={(e) =>
                         setNewFw({ ...newFw, time: e.target.value })
                       }
-                      className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-teal-500 focus:border-teal-500 block p-2.5 outline-none"
+                      className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-purple-500 focus:border-purple-500 block p-2.5 outline-none"
                     />
                   </div>
                 </div>
@@ -974,7 +974,7 @@ export default function LeadDetails() {
                     onChange={(e) =>
                       setNewFw({ ...newFw, priority: e.target.value })
                     }
-                    className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-teal-500 focus:border-teal-500 block p-2.5 outline-none"
+                    className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-purple-500 focus:border-purple-500 block p-2.5 outline-none"
                   >
                     <option value="Low">Low</option>
                     <option value="Medium">Medium</option>
@@ -992,7 +992,7 @@ export default function LeadDetails() {
                     onChange={(e) =>
                       setNewFw({ ...newFw, notes: e.target.value })
                     }
-                    className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-teal-500 focus:border-teal-500 block p-2.5 resize-y outline-none"
+                    className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-purple-500 focus:border-purple-500 block p-2.5 resize-y outline-none"
                   />
                 </div>
               </form>
@@ -1009,7 +1009,7 @@ export default function LeadDetails() {
               <button
                 type="submit"
                 form="schedule-form"
-                className="px-4 py-2 bg-teal-500 hover:bg-teal-600 text-brand-light text-sm font-bold rounded-lg transition-colors"
+                className="px-4 py-2 bg-purple-500 hover:bg-purple-600 text-brand-light text-sm font-bold rounded-lg transition-colors"
               >
                 Schedule
               </button>

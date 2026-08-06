@@ -276,7 +276,7 @@ export default function Leads() {
   const getTwStatusColor = (statusName) => {
     switch (statusName?.toLowerCase()) {
       case "new":
-        return "bg-teal-500/10 text-teal-500 border border-teal-500/20";
+        return "bg-purple-500/10 text-purple-500 border border-purple-500/20";
       case "follow up":
         return "bg-orange-500/10 text-orange-500 border border-orange-500/20";
       case "converted":
@@ -342,7 +342,7 @@ export default function Leads() {
               }}
               className={`flex-shrink-0 px-4 py-3 text-sm font-bold border-b-2 whitespace-nowrap transition-colors ${
                 leadTypeTab === tab.name
-                  ? "border-teal-500 text-teal-500"
+                  ? "border-purple-500 text-purple-500"
                   : "border-transparent text-brand-primary/70 hover:text-brand-primary hover:border-brand-secondary"
               }`}
             >
@@ -350,7 +350,7 @@ export default function Leads() {
               <span
                 className={`ml-2 px-1.5 py-0.5 rounded text-[10px] ${
                   leadTypeTab === tab.name
-                    ? "bg-teal-500/20 text-teal-500"
+                    ? "bg-purple-500/20 text-purple-500"
                     : "bg-brand-secondary/30 text-brand-primary/70"
                 }`}
               >
@@ -372,7 +372,7 @@ export default function Leads() {
               placeholder="Search name, phone, email, cow type..."
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              className="w-full pl-9 pr-3 py-2 bg-brand-light border border-brand-secondary rounded-lg text-sm text-brand-primary focus:outline-none focus:border-teal-500 transition-colors"
+              className="w-full pl-9 pr-3 py-2 bg-brand-light border border-brand-secondary rounded-lg text-sm text-brand-primary focus:outline-none focus:border-purple-500 transition-colors"
             />
           </div>
 
@@ -383,7 +383,7 @@ export default function Leads() {
               onChange={(e) => {
                 setService(e.target.value);
               }}
-              className="w-full px-3 py-2 bg-brand-light border border-brand-secondary rounded-lg text-sm text-brand-primary focus:outline-none focus:border-teal-500 transition-colors appearance-none"
+              className="w-full px-3 py-2 bg-brand-light border border-brand-secondary rounded-lg text-sm text-brand-primary focus:outline-none focus:border-purple-500 transition-colors appearance-none"
             >
               <option value="All">All Services</option>
               {activeServices.map((s) => (
@@ -398,7 +398,7 @@ export default function Leads() {
             <select
               value={salesperson}
               onChange={(e) => setSalesperson(e.target.value)}
-              className="w-full px-3 py-2 bg-brand-light border border-brand-secondary rounded-lg text-sm text-brand-primary focus:outline-none focus:border-teal-500 transition-colors appearance-none"
+              className="w-full px-3 py-2 bg-brand-light border border-brand-secondary rounded-lg text-sm text-brand-primary focus:outline-none focus:border-purple-500 transition-colors appearance-none"
             >
               <option value="All">All Reps</option>
               {salespeople.map((rep) => (
@@ -414,7 +414,7 @@ export default function Leads() {
             <select
               value={status}
               onChange={(e) => setStatus(e.target.value)}
-              className="w-full px-3 py-2 bg-brand-light border border-brand-secondary rounded-lg text-sm text-brand-primary focus:outline-none focus:border-teal-500 transition-colors appearance-none"
+              className="w-full px-3 py-2 bg-brand-light border border-brand-secondary rounded-lg text-sm text-brand-primary focus:outline-none focus:border-purple-500 transition-colors appearance-none"
             >
               <option value="All">All Statuses</option>
               <option value="New">New</option>
@@ -487,7 +487,7 @@ export default function Leads() {
                         <div className="flex items-center gap-2">
                           <button
                             onClick={() => navigate(`/lead-details/${lead.id}`)}
-                            className="text-sm font-bold text-teal-400 hover:text-teal-300 hover:underline text-left"
+                            className="text-sm font-bold text-purple-400 hover:text-purple-300 hover:underline text-left"
                           >
                             {lead.name?.substring(0, 25)}
                           </button>
@@ -559,7 +559,7 @@ export default function Leads() {
                         </button>
                         <button
                           onClick={() => navigate(`/lead-details/${lead.id}`)}
-                          className="p-1.5 text-teal-500 hover:text-teal-400 hover:bg-teal-500/10 rounded transition-colors"
+                          className="p-1.5 text-purple-500 hover:text-purple-400 hover:bg-purple-500/10 rounded transition-colors"
                           title="Open Detail"
                         >
                           <ExternalLink className="w-4 h-4" />
@@ -592,7 +592,7 @@ export default function Leads() {
                 setRowsPerPage(Number(e.target.value));
                 setPage(0);
               }}
-              className="bg-brand-light border border-brand-secondary rounded px-2 py-1 focus:outline-none focus:border-teal-500"
+              className="bg-brand-light border border-brand-secondary rounded px-2 py-1 focus:outline-none focus:border-purple-500"
             >
               <option value={5}>5</option>
               <option value={10}>10</option>
@@ -650,7 +650,7 @@ export default function Leads() {
 
             <div className="flex-1 overflow-y-auto p-6 space-y-6">
               <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-full bg-teal-500 flex items-center justify-center text-brand-light font-bold text-xl">
+                <div className="w-12 h-12 rounded-full bg-purple-500 flex items-center justify-center text-brand-light font-bold text-xl">
                   {selectedLead.name.substring(0, 1).toUpperCase()}
                 </div>
                 <div>
@@ -778,7 +778,7 @@ export default function Leads() {
                   setDrawerOpen(false);
                   navigate(`/lead-details/${selectedLead.id}`);
                 }}
-                className="w-full py-2 bg-teal-500 hover:bg-teal-600 text-brand-light font-bold rounded-lg transition-colors"
+                className="w-full py-2 bg-purple-500 hover:bg-purple-600 text-brand-light font-bold rounded-lg transition-colors"
               >
                 Go to Workspace
               </button>
@@ -851,7 +851,7 @@ export default function Leads() {
                       onChange={(e) =>
                         setFormFields({ ...formFields, name: e.target.value })
                       }
-                      className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-teal-500"
+                      className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-purple-500"
                     />
                   </div>
                   <div>
@@ -868,7 +868,7 @@ export default function Leads() {
                           phone: e.target.value.replace(/[^0-9+]/g, ""),
                         })
                       }
-                      className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-teal-500"
+                      className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-purple-500"
                     />
                   </div>
                   <div>
@@ -881,7 +881,7 @@ export default function Leads() {
                       onChange={(e) =>
                         setFormFields({ ...formFields, email: e.target.value })
                       }
-                      className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-teal-500"
+                      className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-purple-500"
                     />
                   </div>
                   <div>
@@ -893,7 +893,7 @@ export default function Leads() {
                       onChange={(e) =>
                         setFormFields({ ...formFields, source: e.target.value })
                       }
-                      className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-teal-500"
+                      className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-purple-500"
                     >
                       {sources.map((src) => (
                         <option key={src} value={src}>
@@ -915,7 +915,7 @@ export default function Leads() {
                           service: e.target.value,
                         })
                       }
-                      className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-teal-500 appearance-none"
+                      className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-purple-500 appearance-none"
                     >
                       {activeServices.map((s) => (
                         <option key={s.code} value={s.code}>
@@ -938,7 +938,7 @@ export default function Leads() {
                         })
                       }
                       disabled={currentUser?.role === "Sales Representative"}
-                      className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-teal-500 disabled:opacity-50 disabled:cursor-not-allowed"
+                      className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-purple-500 disabled:opacity-50 disabled:cursor-not-allowed"
                     >
                       <option value="Unassigned">Unassigned (Auto Assign)</option>
                       {currentUser?.role !== "Sales Representative" && 
@@ -963,7 +963,7 @@ export default function Leads() {
                       onChange={(e) =>
                         setFormFields({ ...formFields, status: e.target.value })
                       }
-                      className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-teal-500"
+                      className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-purple-500"
                     >
                       <option value="New">New</option>
                       <option value="Follow Up">Follow Up</option>
@@ -987,7 +987,7 @@ export default function Leads() {
                           onChange={(e) =>
                             setFormFields({ ...formFields, followupType: e.target.value })
                           }
-                          className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-teal-500"
+                          className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-purple-500"
                         >
                           <option value="Call">Call</option>
                           <option value="WhatsApp">WhatsApp</option>
@@ -1006,7 +1006,7 @@ export default function Leads() {
                           onChange={(e) =>
                             setFormFields({ ...formFields, nextFollowUp: e.target.value })
                           }
-                          className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-teal-500"
+                          className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-purple-500"
                         />
                       </div>
                       <div>
@@ -1019,7 +1019,7 @@ export default function Leads() {
                           onChange={(e) =>
                             setFormFields({ ...formFields, followupTime: e.target.value })
                           }
-                          className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-teal-500"
+                          className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-purple-500"
                         />
                       </div>
                     </>
@@ -1035,7 +1035,7 @@ export default function Leads() {
                       onChange={(e) =>
                         setFormFields({ ...formFields, notes: e.target.value })
                       }
-                      className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-teal-500"
+                      className="w-full bg-brand-light border border-brand-secondary rounded-lg px-3 py-2 text-sm text-brand-primary focus:outline-none focus:border-purple-500"
                     />
                   </div>
                 </form>
@@ -1053,7 +1053,7 @@ export default function Leads() {
                 </button>
                 <button
                   onClick={addOpen ? handleSaveAdd : handleSaveEdit}
-                  className="px-6 py-2 bg-teal-500 hover:bg-teal-600 text-brand-light text-sm font-bold rounded-lg transition-colors"
+                  className="px-6 py-2 bg-purple-500 hover:bg-purple-600 text-brand-light text-sm font-bold rounded-lg transition-colors"
                 >
                   {addOpen ? "Register Lead" : "Save Changes"}
                 </button>

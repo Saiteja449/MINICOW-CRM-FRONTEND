@@ -64,7 +64,7 @@ export default function Settings() {
           {/* User Profile credentials card */}
           <div className="bg-brand-light border border-brand-secondary rounded-2xl p-6 shadow-sm">
             <h2 className="text-sm font-bold text-brand-primary mb-5 flex items-center gap-2">
-              <ProfileIcon className="text-teal-500 w-5 h-5" /> Representative
+              <ProfileIcon className="text-purple-500 w-5 h-5" /> Representative
               Profile Workspace
             </h2>
 
@@ -79,7 +79,7 @@ export default function Settings() {
                   onChange={(e) =>
                     setProfile({ ...profile, name: e.target.value })
                   }
-                  className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-teal-500 focus:border-teal-500 block p-2.5 outline-none"
+                  className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-purple-500 focus:border-purple-500 block p-2.5 outline-none"
                 />
               </div>
               <div>
@@ -92,7 +92,7 @@ export default function Settings() {
                   onChange={(e) =>
                     setProfile({ ...profile, email: e.target.value })
                   }
-                  className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-teal-500 focus:border-teal-500 block p-2.5 outline-none"
+                  className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-purple-500 focus:border-purple-500 block p-2.5 outline-none"
                 />
               </div>
               <div>
@@ -105,7 +105,7 @@ export default function Settings() {
                   onChange={(e) =>
                     setProfile({ ...profile, phone: e.target.value })
                   }
-                  className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-teal-500 focus:border-teal-500 block p-2.5 outline-none"
+                  className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-purple-500 focus:border-purple-500 block p-2.5 outline-none"
                 />
               </div>
               <div>
@@ -118,7 +118,7 @@ export default function Settings() {
                   onChange={(e) =>
                     setProfile({ ...profile, timezone: e.target.value })
                   }
-                  className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-teal-500 focus:border-teal-500 block p-2.5 outline-none"
+                  className="w-full bg-brand-light border border-brand-secondary text-brand-primary text-sm rounded-lg focus:ring-purple-500 focus:border-purple-500 block p-2.5 outline-none"
                 />
               </div>
             </div>
@@ -127,7 +127,7 @@ export default function Settings() {
           {/* Aesthetics and themes preferentials */}
           <div className="bg-brand-light border border-brand-secondary rounded-2xl p-6 shadow-sm">
             <h2 className="text-sm font-bold text-brand-primary mb-5 flex items-center gap-2">
-              <ThemeIcon className="text-teal-500 w-5 h-5" /> Cosmetics & Theme
+              <ThemeIcon className="text-purple-500 w-5 h-5" /> Cosmetics & Theme
               Settings
             </h2>
 
@@ -144,7 +144,7 @@ export default function Settings() {
                     disabled
                     checked={themePref === "light"}
                     onChange={(e) => setThemePref(e.target.value)}
-                    className="text-teal-500 focus:ring-teal-500 bg-brand-light border-brand-secondary w-4 h-4"
+                    className="text-purple-500 focus:ring-purple-500 bg-brand-light border-brand-secondary w-4 h-4"
                   />
                   <span className="text-sm text-brand-primary">
                     Classic Alabaster (Light)
@@ -157,7 +157,7 @@ export default function Settings() {
                     value="dark"
                     checked={themePref === "dark"}
                     onChange={(e) => setThemePref(e.target.value)}
-                    className="text-teal-500 focus:ring-teal-500 bg-brand-light border-brand-secondary w-4 h-4"
+                    className="text-purple-500 focus:ring-purple-500 bg-brand-light border-brand-secondary w-4 h-4"
                   />
                   <span className="text-sm text-brand-primary">
                     Deep Charcoal (Dark)
@@ -179,7 +179,7 @@ export default function Settings() {
                     disabled
                     checked={accentColor === "blue"}
                     onChange={(e) => setAccentColor(e.target.value)}
-                    className="text-teal-500 focus:ring-teal-500 bg-brand-light border-brand-secondary w-4 h-4"
+                    className="text-purple-500 focus:ring-purple-500 bg-brand-light border-brand-secondary w-4 h-4"
                   />
                   <span className="text-sm text-brand-primary">
                     Sapphire Blue
@@ -192,7 +192,7 @@ export default function Settings() {
                     value="teal"
                     checked={accentColor === "teal"}
                     onChange={(e) => setAccentColor(e.target.value)}
-                    className="text-teal-500 focus:ring-teal-500 bg-brand-light border-brand-secondary w-4 h-4"
+                    className="text-purple-500 focus:ring-purple-500 bg-brand-light border-brand-secondary w-4 h-4"
                   />
                   <span className="text-sm text-brand-primary">Ocean Teal</span>
                 </label>
@@ -204,7 +204,7 @@ export default function Settings() {
                     disabled
                     checked={accentColor === "purple"}
                     onChange={(e) => setAccentColor(e.target.value)}
-                    className="text-teal-500 focus:ring-teal-500 bg-brand-light border-brand-secondary w-4 h-4"
+                    className="text-purple-500 focus:ring-purple-500 bg-brand-light border-brand-secondary w-4 h-4"
                   />
                   <span className="text-sm text-brand-primary">
                     Amethyst Purple
@@ -220,7 +220,7 @@ export default function Settings() {
           {/* System notifications channels preferences */}
           <div className="bg-brand-light border border-brand-secondary rounded-2xl p-6 shadow-sm">
             <h2 className="text-sm font-bold text-brand-primary mb-5 flex items-center gap-2">
-              <NotificationIcon className="text-teal-500 w-5 h-5" />{" "}
+              <NotificationIcon className="text-purple-500 w-5 h-5" />{" "}
               Communication Preferences
             </h2>
 
@@ -243,9 +243,9 @@ export default function Settings() {
                       emailAlerts: !notifications.emailAlerts,
                     })
                   }
-                  className={`relative inline-flex h-5 w-9 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-teal-500 focus:ring-offset-2 focus:ring-offset-brand-light ${
+                  className={`relative inline-flex h-5 w-9 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-offset-2 focus:ring-offset-brand-light ${
                     notifications.emailAlerts
-                      ? "bg-teal-500"
+                      ? "bg-purple-500"
                       : "bg-brand-secondary/30"
                   }`}
                 >
@@ -272,9 +272,9 @@ export default function Settings() {
                       overdueTasks: !notifications.overdueTasks,
                     })
                   }
-                  className={`relative inline-flex h-5 w-9 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-teal-500 focus:ring-offset-2 focus:ring-offset-brand-light ${
+                  className={`relative inline-flex h-5 w-9 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-offset-2 focus:ring-offset-brand-light ${
                     notifications.overdueTasks
-                      ? "bg-teal-500"
+                      ? "bg-purple-500"
                       : "bg-brand-secondary/30"
                   }`}
                 >
@@ -302,9 +302,9 @@ export default function Settings() {
                       insurances: !notifications.insurances,
                     })
                   }
-                  className={`relative inline-flex h-5 w-9 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-teal-500 focus:ring-offset-2 focus:ring-offset-brand-light ${
+                  className={`relative inline-flex h-5 w-9 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-offset-2 focus:ring-offset-brand-light ${
                     notifications.insurances
-                      ? "bg-teal-500"
+                      ? "bg-purple-500"
                       : "bg-brand-secondary/30"
                   }`}
                 >
@@ -319,7 +319,7 @@ export default function Settings() {
           {/* Quick Action save */}
           <button
             type="submit"
-            className="w-full flex items-center justify-center gap-2 bg-teal-500 hover:bg-teal-600 text-brand-light font-bold py-3 px-4 rounded-xl transition-colors"
+            className="w-full flex items-center justify-center gap-2 bg-purple-500 hover:bg-purple-600 text-brand-light font-bold py-3 px-4 rounded-xl transition-colors"
           >
             <SaveIcon className="w-5 h-5" />
             Save configurations

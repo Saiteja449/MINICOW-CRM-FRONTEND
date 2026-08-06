@@ -1,6 +1,6 @@
-export const API_BASE_URL = true
-  ? "http://localhost:5000/api"
-  : "https://holyminicow.com/crm-beta/api";
+export const API_BASE_URL = false
+  ? "http://localhost:8005/api"
+  : "https://holyminicow.com/minicow-crm-live/api";
 
 export const API_ENDPOINTS = {
   AUTH: {

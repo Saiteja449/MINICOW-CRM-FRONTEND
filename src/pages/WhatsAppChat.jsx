@@ -493,12 +493,12 @@ export default function WhatsAppChat() {
   });
 
   return (
-    <div className="flex flex-col h-[calc(100vh-70px)] relative overflow-hidden bg-[#0a1128] text-white">
+    <div className="flex flex-col h-[calc(100vh-70px)] relative overflow-hidden bg-[#130a28] text-white">
       {/* Top Header Connection Status Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-4 p-4 border-b border-[#1c2d5a] bg-[#0c1635]">
+      <div className="flex flex-wrap items-center justify-between gap-4 p-4 border-b border-[#361c5a] bg-[#1a0c35]">
         <div className="flex items-center gap-3">
-          <div className="p-2 bg-[#1c2d5a] rounded-xl">
-            <MessageSquare className="w-6 h-6 text-teal-400" />
+          <div className="p-2 bg-[#361c5a] rounded-xl">
+            <MessageSquare className="w-6 h-6 text-purple-400" />
           </div>
           <div>
             <h1 className="text-lg font-bold tracking-tight">
@@ -577,7 +577,7 @@ export default function WhatsAppChat() {
             <button
               onClick={handleConnect}
               disabled={sessionLoading}
-              className="flex items-center gap-2 bg-teal-500 hover:bg-teal-600 disabled:opacity-50 text-white font-bold py-2 px-4 rounded-xl transition-all text-sm"
+              className="flex items-center gap-2 bg-purple-500 hover:bg-purple-600 disabled:opacity-50 text-white font-bold py-2 px-4 rounded-xl transition-all text-sm"
             >
               <RefreshCw className={`w-4 h-4 ${sessionLoading ? "animate-spin" : ""}`} />
               {sessions.filter(s => s.status !== "disconnected").length === 0 ? "Link WhatsApp" : "Add Another Device"}
@@ -586,7 +586,7 @@ export default function WhatsAppChat() {
 
           <button
             onClick={() => setKbOpen(true)}
-            className="p-2 bg-[#1c2d5a] hover:bg-[#253b75] rounded-xl text-teal-400 transition-colors"
+            className="p-2 bg-[#361c5a] hover:bg-[#482575] rounded-xl text-purple-400 transition-colors"
             title="Configure AI FAQs"
           >
             <Settings className="w-5 h-5" />
@@ -597,21 +597,21 @@ export default function WhatsAppChat() {
       {/* Main Layout Pane */}
       <div className="flex flex-1 overflow-hidden min-h-0">
         {/* Left Side: Conversation List */}
-        <div className="w-80 flex flex-col border-r border-[#1c2d5a] bg-[#0c1635] shrink-0">
-          <div className="p-3 border-b border-[#1c2d5a]">
+        <div className="w-80 flex flex-col border-r border-[#361c5a] bg-[#1a0c35] shrink-0">
+          <div className="p-3 border-b border-[#361c5a]">
             <input
               type="text"
               placeholder="Search conversations..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full bg-[#101b3f] border border-[#20346c] rounded-xl px-4 py-2.5 outline-none focus:border-teal-400 text-sm"
+              className="w-full bg-[#21103f] border border-[#3e206c] rounded-xl px-4 py-2.5 outline-none focus:border-purple-400 text-sm"
             />
           </div>
 
           <div className="flex-1 overflow-y-auto">
             {conversationsLoading ? (
               <div className="p-6 text-center text-brand-secondary/50">
-                <RefreshCw className="w-8 h-8 animate-spin mx-auto mb-2 text-teal-400" />
+                <RefreshCw className="w-8 h-8 animate-spin mx-auto mb-2 text-purple-400" />
                 Loading conversations...
               </div>
             ) : filteredConversations.length === 0 ? (
@@ -619,7 +619,7 @@ export default function WhatsAppChat() {
                 No active conversations found
               </div>
             ) : (
-              <ul className="divide-y divide-[#182855]/40">
+              <ul className="divide-y divide-[#301855]/40">
                 {filteredConversations.map((conv) => {
                   const lead = conv.leadId;
                   const isSelected = selectedConv?.id === conv.id;
@@ -631,11 +631,11 @@ export default function WhatsAppChat() {
                       <button
                         onClick={() => handleSelectConversation(conv)}
                         className={`w-full flex items-start gap-3 p-3.5 text-left transition-colors ${
-                          isSelected ? "bg-[#162758]" : "hover:bg-[#11204d]"
+                          isSelected ? "bg-[#2f1658]" : "hover:bg-[#24114d]"
                         }`}
                       >
                         {/* Avatar */}
-                        <div className="w-10 h-10 rounded-full bg-teal-500/20 text-teal-400 flex items-center justify-center font-bold text-sm shrink-0 border border-teal-500/30">
+                        <div className="w-10 h-10 rounded-full bg-purple-500/20 text-purple-400 flex items-center justify-center font-bold text-sm shrink-0 border border-purple-500/30">
                           {leadName.substring(0, 2).toUpperCase()}
                         </div>
 
@@ -661,7 +661,7 @@ export default function WhatsAppChat() {
                           </p>
 
                           <div className="flex items-center justify-between mt-2">
-                            <span className="px-1.5 py-0.5 bg-teal-500/10 text-teal-400 text-[9px] rounded-md font-bold uppercase tracking-wider">
+                            <span className="px-1.5 py-0.5 bg-purple-500/10 text-purple-400 text-[9px] rounded-md font-bold uppercase tracking-wider">
                               {status}
                             </span>
 
@@ -696,13 +696,13 @@ export default function WhatsAppChat() {
         </div>
 
         {/* Center: Message Logs timeline */}
-        <div className="flex-1 flex flex-col bg-[#080d22] min-w-0">
+        <div className="flex-1 flex flex-col bg-[#0f0822] min-w-0">
           {selectedConv ? (
             <>
               {/* Chat room Header */}
-              <div className="flex items-center justify-between p-3.5 border-b border-[#1c2d5a] bg-[#0c1635]">
+              <div className="flex items-center justify-between p-3.5 border-b border-[#361c5a] bg-[#1a0c35]">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-full bg-teal-500/10 text-teal-400 flex items-center justify-center font-bold text-sm shrink-0">
+                  <div className="w-10 h-10 rounded-full bg-purple-500/10 text-purple-400 flex items-center justify-center font-bold text-sm shrink-0">
                     {(selectedConv.leadId?.name || "Unknown")
                       .substring(0, 2)
                       .toUpperCase()}
@@ -727,8 +727,8 @@ export default function WhatsAppChat() {
                       onClick={handleToggleAI}
                       className={`relative inline-flex h-6 w-11 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none ${
                         selectedConv.leadId?.aiEnabled
-                          ? "bg-teal-500"
-                          : "bg-[#1c2d5a]"
+                          ? "bg-purple-500"
+                          : "bg-[#361c5a]"
                       }`}
                     >
                       <span
@@ -745,7 +745,7 @@ export default function WhatsAppChat() {
                     onClick={() =>
                       navigate(`/lead-details/${selectedConv.leadId?.id}`)
                     }
-                    className="text-xs font-bold text-teal-400 hover:text-teal-300 border border-teal-500/30 bg-teal-500/5 px-3 py-1.5 rounded-lg"
+                    className="text-xs font-bold text-purple-400 hover:text-purple-300 border border-purple-500/30 bg-purple-500/5 px-3 py-1.5 rounded-lg"
                   >
                     View Lead Record
                   </button>
@@ -756,7 +756,7 @@ export default function WhatsAppChat() {
               <div className="flex-1 overflow-y-auto p-4 space-y-4">
                 {messagesLoading ? (
                   <div className="flex flex-col items-center justify-center h-full text-brand-secondary/50">
-                    <RefreshCw className="w-8 h-8 animate-spin text-teal-400 mb-2" />
+                    <RefreshCw className="w-8 h-8 animate-spin text-purple-400 mb-2" />
                     Fetching chat transcripts...
                   </div>
                 ) : (
@@ -772,13 +772,13 @@ export default function WhatsAppChat() {
                           <div
                             className={`max-w-[70%] rounded-2xl p-3 shadow-md relative group ${
                               isIncoming
-                                ? "bg-[#162145] text-white rounded-tl-none border border-[#213264]"
-                                : "bg-teal-600 text-white rounded-tr-none"
+                                ? "bg-[#281645] text-white rounded-tl-none border border-[#3e2164]"
+                                : "bg-purple-600 text-white rounded-tr-none"
                             }`}
                           >
                             {/* AI Generated tag badge */}
                             {!isIncoming && msg.aiGenerated && (
-                              <span className="inline-flex items-center gap-0.5 px-1 py-0.2 bg-[#0a1128]/40 text-teal-200 text-[8px] rounded font-semibold mb-1">
+                              <span className="inline-flex items-center gap-0.5 px-1 py-0.2 bg-[#130a28]/40 text-purple-200 text-[8px] rounded font-semibold mb-1">
                                 <Bot className="w-2.5 h-2.5" /> AI Reply
                               </span>
                             )}
@@ -787,7 +787,7 @@ export default function WhatsAppChat() {
                             {!isIncoming &&
                               !msg.aiGenerated &&
                               msg.senderName && (
-                                <span className="inline-flex items-center gap-0.5 px-1 py-0.2 bg-[#0a1128]/20 text-white text-[9px] rounded font-semibold mb-1">
+                                <span className="inline-flex items-center gap-0.5 px-1 py-0.2 bg-[#130a28]/20 text-white text-[9px] rounded font-semibold mb-1">
                                   <User className="w-2.5 h-2.5" />{" "}
                                   {msg.senderName}
                                 </span>
@@ -807,7 +807,7 @@ export default function WhatsAppChat() {
                             {/* Audio message handler */}
                             {msg.mediaUrl && msg.messageType === "audio" && (
                               <div className="mb-2 flex items-center gap-2 p-2 bg-black/10 rounded-lg">
-                                <Play className="w-4 h-4 text-teal-200 cursor-pointer" />
+                                <Play className="w-4 h-4 text-purple-200 cursor-pointer" />
                                 <audio
                                   controls
                                   src={`${BACKEND_URL}${msg.mediaUrl}`}
@@ -822,7 +822,7 @@ export default function WhatsAppChat() {
                                 href={`${BACKEND_URL}${msg.mediaUrl}`}
                                 target="_blank"
                                 rel="noreferrer"
-                                className="mb-2 flex items-center gap-2 p-2.5 bg-black/10 rounded-lg text-teal-100 hover:text-white border border-white/10"
+                                className="mb-2 flex items-center gap-2 p-2.5 bg-black/10 rounded-lg text-purple-100 hover:text-white border border-white/10"
                               >
                                 <FileText className="w-5 h-5" />
                                 <span className="text-xs font-semibold truncate max-w-[180px]">
@@ -833,7 +833,7 @@ export default function WhatsAppChat() {
 
                             {/* Location rendering */}
                             {msg.messageType === "location" && (
-                              <div className="mb-2 flex items-center gap-2 p-2 bg-[#0a1128]/35 rounded-lg text-xs font-medium">
+                              <div className="mb-2 flex items-center gap-2 p-2 bg-[#130a28]/35 rounded-lg text-xs font-medium">
                                 <MapPin className="w-4 h-4 text-red-400" />
                                 <span>{msg.text}</span>
                               </div>
@@ -875,7 +875,7 @@ export default function WhatsAppChat() {
                     {/* Live typing status */}
                     {isTyping && (
                       <div className="flex justify-start">
-                        <div className="bg-[#162145] text-teal-400 rounded-2xl rounded-tl-none p-3 border border-[#213264] flex items-center gap-2">
+                        <div className="bg-[#281645] text-purple-400 rounded-2xl rounded-tl-none p-3 border border-[#3e2164] flex items-center gap-2">
                           <Bot className="w-4 h-4 animate-bounce" />
                           <span className="text-xs font-semibold">
                             Gemini AI is crafting reply...
@@ -891,9 +891,9 @@ export default function WhatsAppChat() {
               {/* Chat Input footer */}
               <form
                 onSubmit={handleSend}
-                className="p-3 border-t border-[#1c2d5a] bg-[#0c1635] flex items-center gap-2"
+                className="p-3 border-t border-[#361c5a] bg-[#1a0c35] flex items-center gap-2"
               >
-                <div className="flex-1 relative flex items-center bg-[#101b3f] border border-[#20346c] rounded-xl px-4 py-2.5">
+                <div className="flex-1 relative flex items-center bg-[#21103f] border border-[#3e206c] rounded-xl px-4 py-2.5">
                   <input
                     type="text"
                     placeholder="Type message..."
@@ -905,7 +905,7 @@ export default function WhatsAppChat() {
 
                 <button
                   type="submit"
-                  className="p-2.5 bg-teal-500 hover:bg-teal-600 rounded-xl text-white transition-all shrink-0 shadow-lg"
+                  className="p-2.5 bg-purple-500 hover:bg-purple-600 rounded-xl text-white transition-all shrink-0 shadow-lg"
                 >
                   <Send className="w-5 h-5" />
                 </button>
@@ -913,7 +913,7 @@ export default function WhatsAppChat() {
             </>
           ) : (
             <div className="flex-1 flex flex-col items-center justify-center text-center p-8 text-brand-secondary/45">
-              <MessageSquare className="w-16 h-16 mb-4 text-[#1d2d5a]" />
+              <MessageSquare className="w-16 h-16 mb-4 text-[#381d5a]" />
               <h2 className="text-xl font-bold text-white mb-1">
                 Select a Conversation
               </h2>
@@ -927,10 +927,10 @@ export default function WhatsAppChat() {
 
         {/* Right side: AI Qualification insights sidebar */}
         {selectedConv && (
-          <div className="w-80 border-l border-[#1c2d5a] bg-[#0c1635] flex flex-col overflow-y-auto shrink-0 p-4 space-y-6">
+          <div className="w-80 border-l border-[#361c5a] bg-[#1a0c35] flex flex-col overflow-y-auto shrink-0 p-4 space-y-6">
             {/* Qualification Form */}
             <div>
-              <div className="flex items-center gap-2 mb-4 border-b border-[#1c2d5a] pb-2 text-white">
+              <div className="flex items-center gap-2 mb-4 border-b border-[#361c5a] pb-2 text-white">
                 <Brain className="w-5 h-5 text-indigo-400" />
                 <h2 className="font-bold text-sm uppercase tracking-wide">
                   Lead Qualifications
@@ -951,7 +951,7 @@ export default function WhatsAppChat() {
                     onChange={(e) =>
                       setQualForm({ ...qualForm, cowType: e.target.value })
                     }
-                    className="w-full bg-[#101b3f] border border-[#20346c] text-white text-xs rounded-lg p-2 outline-none"
+                    className="w-full bg-[#21103f] border border-[#3e206c] text-white text-xs rounded-lg p-2 outline-none"
                     placeholder="e.g. Nano Cow, Punganuru"
                   />
                 </div>
@@ -966,7 +966,7 @@ export default function WhatsAppChat() {
                     onChange={(e) =>
                       setQualForm({ ...qualForm, city: e.target.value })
                     }
-                    className="w-full bg-[#101b3f] border border-[#20346c] text-white text-xs rounded-lg p-2 outline-none"
+                    className="w-full bg-[#21103f] border border-[#3e206c] text-white text-xs rounded-lg p-2 outline-none"
                     placeholder="Hyderabad, Delhi"
                   />
                 </div>
@@ -984,7 +984,7 @@ export default function WhatsAppChat() {
                       onChange={(e) =>
                         setQualForm({ ...qualForm, intent: e.target.value })
                       }
-                      className="w-full bg-[#101b3f] border border-[#20346c] text-white text-xs rounded-lg p-2 outline-none"
+                      className="w-full bg-[#21103f] border border-[#3e206c] text-white text-xs rounded-lg p-2 outline-none"
                       placeholder="Buy / Adoption"
                     />
                   </div>
@@ -997,7 +997,7 @@ export default function WhatsAppChat() {
                       onChange={(e) =>
                         setQualForm({ ...qualForm, urgency: e.target.value })
                       }
-                      className="w-full bg-[#101b3f] border border-[#20346c] text-white text-xs rounded-lg p-2 outline-none"
+                      className="w-full bg-[#21103f] border border-[#3e206c] text-white text-xs rounded-lg p-2 outline-none"
                     >
                       <option value="High">High</option>
                       <option value="Medium">Medium</option>
@@ -1017,7 +1017,7 @@ export default function WhatsAppChat() {
                       onChange={(e) =>
                         setQualForm({ ...qualForm, budget: e.target.value })
                       }
-                      className="w-full bg-[#101b3f] border border-[#20346c] text-white text-xs rounded-lg p-2 outline-none"
+                      className="w-full bg-[#21103f] border border-[#3e206c] text-white text-xs rounded-lg p-2 outline-none"
                       placeholder="E.g. $500"
                     />
                   </div>
@@ -1036,7 +1036,7 @@ export default function WhatsAppChat() {
                           interestScore: parseInt(e.target.value) || 0,
                         })
                       }
-                      className="w-full bg-[#101b3f] border border-[#20346c] text-white text-xs rounded-lg p-2 outline-none"
+                      className="w-full bg-[#21103f] border border-[#3e206c] text-white text-xs rounded-lg p-2 outline-none"
                     />
                   </div>
                 </div>
@@ -1044,7 +1044,7 @@ export default function WhatsAppChat() {
                 <button
                   type="submit"
                   disabled={savingQual}
-                  className="w-full bg-teal-500 hover:bg-teal-600 disabled:opacity-50 text-white font-bold py-2 rounded-lg text-xs transition-colors"
+                  className="w-full bg-purple-500 hover:bg-purple-600 disabled:opacity-50 text-white font-bold py-2 rounded-lg text-xs transition-colors"
                 >
                   {savingQual ? "Saving..." : "Update Qualification Data"}
                 </button>
@@ -1053,8 +1053,8 @@ export default function WhatsAppChat() {
 
             {/* AI Tags Section */}
             <div>
-              <div className="flex items-center gap-2 mb-3 border-b border-[#1c2d5a] pb-2 text-white">
-                <Tag className="w-5 h-5 text-teal-400" />
+              <div className="flex items-center gap-2 mb-3 border-b border-[#361c5a] pb-2 text-white">
+                <Tag className="w-5 h-5 text-purple-400" />
                 <h2 className="font-bold text-sm uppercase tracking-wide">
                   Lead Tags
                 </h2>
@@ -1064,12 +1064,12 @@ export default function WhatsAppChat() {
                 {(selectedConv.leadId?.aiTags || []).map((tag, idx) => (
                   <span
                     key={idx}
-                    className="inline-flex items-center gap-1 px-2.5 py-1 bg-teal-500/10 text-teal-300 rounded-full text-xs font-semibold"
+                    className="inline-flex items-center gap-1 px-2.5 py-1 bg-purple-500/10 text-purple-300 rounded-full text-xs font-semibold"
                   >
                     {tag}
                     <button
                       onClick={() => handleDeleteTag(tag)}
-                      className="text-teal-400 hover:text-red-400 transition-colors ml-1 font-bold text-[10px]"
+                      className="text-purple-400 hover:text-red-400 transition-colors ml-1 font-bold text-[10px]"
                     >
                       ×
                     </button>
@@ -1083,11 +1083,11 @@ export default function WhatsAppChat() {
                   placeholder="New tag..."
                   value={newTagInput}
                   onChange={(e) => setNewTagInput(e.target.value)}
-                  className="flex-grow bg-[#101b3f] border border-[#20346c] text-white text-xs rounded-lg p-2 outline-none"
+                  className="flex-grow bg-[#21103f] border border-[#3e206c] text-white text-xs rounded-lg p-2 outline-none"
                 />
                 <button
                   type="submit"
-                  className="px-3 bg-[#20346c] hover:bg-[#2e4a9c] text-white rounded-lg text-xs"
+                  className="px-3 bg-[#3e206c] hover:bg-[#592e9c] text-white rounded-lg text-xs"
                 >
                   Add
                 </button>
@@ -1096,14 +1096,14 @@ export default function WhatsAppChat() {
 
             {/* Summary Insights */}
             <div>
-              <div className="flex items-center gap-2 mb-3 border-b border-[#1c2d5a] pb-2 text-white">
+              <div className="flex items-center gap-2 mb-3 border-b border-[#361c5a] pb-2 text-white">
                 <Sparkles className="w-5 h-5 text-indigo-400" />
                 <h2 className="font-bold text-sm uppercase tracking-wide">
                   Conversation Insights
                 </h2>
               </div>
 
-              <div className="space-y-3.5 bg-[#101b3f]/40 p-3 rounded-xl border border-[#1b2d5a]/60 text-xs">
+              <div className="space-y-3.5 bg-[#21103f]/40 p-3 rounded-xl border border-[#351b5a]/60 text-xs">
                 <div>
                   <h4 className="text-[10px] font-bold uppercase tracking-wider text-brand-secondary/50 mb-1">
                     AI Summary
@@ -1127,7 +1127,7 @@ export default function WhatsAppChat() {
                     <h4 className="text-[10px] font-bold uppercase tracking-wider text-brand-secondary/50 mb-0.5">
                       Prob. Conversion
                     </h4>
-                    <span className="font-bold text-teal-400 text-xs flex items-center gap-0.5">
+                    <span className="font-bold text-purple-400 text-xs flex items-center gap-0.5">
                       <TrendingUp className="w-3.5 h-3.5" />
                       {selectedConv.leadId?.probabilityOfConversion ?? 50}%
                     </span>
@@ -1147,8 +1147,8 @@ export default function WhatsAppChat() {
 
             {/* Action Tools */}
             <div>
-              <div className="flex items-center gap-2 mb-3 border-b border-[#1c2d5a] pb-2 text-white">
-                <UserCheck className="w-5 h-5 text-teal-400" />
+              <div className="flex items-center gap-2 mb-3 border-b border-[#361c5a] pb-2 text-white">
+                <UserCheck className="w-5 h-5 text-purple-400" />
                 <h2 className="font-bold text-sm uppercase tracking-wide">
                   CRM Actions
                 </h2>
@@ -1157,9 +1157,9 @@ export default function WhatsAppChat() {
               <div className="flex flex-col gap-2">
                 <button
                   onClick={() => setFollowUpOpen(true)}
-                  className="flex items-center justify-center gap-2 w-full bg-[#1c2d5a] hover:bg-[#253b75] text-white py-2 rounded-lg text-xs font-semibold transition-all border border-[#2b427b]"
+                  className="flex items-center justify-center gap-2 w-full bg-[#361c5a] hover:bg-[#482575] text-white py-2 rounded-lg text-xs font-semibold transition-all border border-[#502b7b]"
                 >
-                  <Calendar className="w-4 h-4 text-teal-400" />
+                  <Calendar className="w-4 h-4 text-purple-400" />
                   Schedule Follow Up
                 </button>
               </div>
@@ -1171,18 +1171,18 @@ export default function WhatsAppChat() {
       {/* FAQ / Knowledge Base Settings Drawer */}
       {kbOpen && (
         <div className="fixed inset-0 z-50 flex justify-end bg-black/60 backdrop-blur-xs">
-          <div className="w-96 bg-[#0c1635] text-white h-full flex flex-col shadow-2xl border-l border-[#1c2d5a]">
+          <div className="w-96 bg-[#1a0c35] text-white h-full flex flex-col shadow-2xl border-l border-[#361c5a]">
             {/* Header */}
-            <div className="flex items-center justify-between p-4 border-b border-[#1c2d5a]">
+            <div className="flex items-center justify-between p-4 border-b border-[#361c5a]">
               <div className="flex items-center gap-2">
-                <Shield className="w-5 h-5 text-teal-400" />
+                <Shield className="w-5 h-5 text-purple-400" />
                 <h3 className="font-bold text-md text-white">
                   AI Knowledge Base FAQs
                 </h3>
               </div>
               <button
                 onClick={() => setKbOpen(false)}
-                className="p-1 hover:bg-[#1c2d5a] rounded-lg text-brand-secondary/80"
+                className="p-1 hover:bg-[#361c5a] rounded-lg text-brand-secondary/80"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -1193,9 +1193,9 @@ export default function WhatsAppChat() {
               {/* FAQ insert form */}
               <form
                 onSubmit={handleCreateKB}
-                className="bg-[#101b3f] p-3.5 rounded-xl border border-[#20346c] space-y-3"
+                className="bg-[#21103f] p-3.5 rounded-xl border border-[#3e206c] space-y-3"
               >
-                <h4 className="font-bold text-xs uppercase tracking-wide text-teal-400">
+                <h4 className="font-bold text-xs uppercase tracking-wide text-purple-400">
                   Add New AI Document
                 </h4>
 
@@ -1210,7 +1210,7 @@ export default function WhatsAppChat() {
                     onChange={(e) =>
                       setNewKB({ ...newKB, title: e.target.value })
                     }
-                    className="w-full bg-[#0a1128] border border-[#20346c] text-white text-xs rounded-lg p-2 outline-none"
+                    className="w-full bg-[#130a28] border border-[#3e206c] text-white text-xs rounded-lg p-2 outline-none"
                     placeholder="e.g. Minicow Delivery Terms"
                   />
                 </div>
@@ -1226,7 +1226,7 @@ export default function WhatsAppChat() {
                     onChange={(e) =>
                       setNewKB({ ...newKB, content: e.target.value })
                     }
-                    className="w-full bg-[#0a1128] border border-[#20346c] text-white text-xs rounded-lg p-2 outline-none"
+                    className="w-full bg-[#130a28] border border-[#3e206c] text-white text-xs rounded-lg p-2 outline-none"
                     placeholder="e.g. Nano Cow is $500, Punganuru is $1500..."
                   />
                 </div>
@@ -1241,7 +1241,7 @@ export default function WhatsAppChat() {
                       onChange={(e) =>
                         setNewKB({ ...newKB, type: e.target.value })
                       }
-                      className="w-full bg-[#0a1128] border border-[#20346c] text-white text-xs rounded-lg p-2 outline-none"
+                      className="w-full bg-[#130a28] border border-[#3e206c] text-white text-xs rounded-lg p-2 outline-none"
                     >
                       <option value="faq">FAQ</option>
                       <option value="company_info">Company Info</option>
@@ -1255,7 +1255,7 @@ export default function WhatsAppChat() {
                     <button
                       type="submit"
                       disabled={savingKB}
-                      className="w-full bg-teal-500 hover:bg-teal-600 disabled:opacity-50 text-white font-bold py-2 rounded-lg text-xs"
+                      className="w-full bg-purple-500 hover:bg-purple-600 disabled:opacity-50 text-white font-bold py-2 rounded-lg text-xs"
                     >
                       {savingKB ? "Saving..." : "Add Entry"}
                     </button>
@@ -1278,7 +1278,7 @@ export default function WhatsAppChat() {
                     {kbItems.map((item) => (
                       <li
                         key={item.id}
-                        className="bg-[#101b3f]/40 p-3 rounded-lg border border-[#1b2d5a]/60 text-xs"
+                        className="bg-[#21103f]/40 p-3 rounded-lg border border-[#351b5a]/60 text-xs"
                       >
                         <div className="flex items-start justify-between gap-2">
                           <div>
@@ -1312,15 +1312,15 @@ export default function WhatsAppChat() {
       {/* Follow Up scheduling modal */}
       {followUpOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-xs">
-          <div className="w-96 bg-[#0c1635] text-white rounded-2xl shadow-2xl border border-[#1c2d5a] p-5">
-            <div className="flex items-center justify-between mb-4 border-b border-[#1c2d5a] pb-2">
+          <div className="w-96 bg-[#1a0c35] text-white rounded-2xl shadow-2xl border border-[#361c5a] p-5">
+            <div className="flex items-center justify-between mb-4 border-b border-[#361c5a] pb-2">
               <h3 className="font-bold text-md flex items-center gap-1.5">
-                <Calendar className="w-5 h-5 text-teal-400" />
+                <Calendar className="w-5 h-5 text-purple-400" />
                 Schedule CRM Follow Up
               </h3>
               <button
                 onClick={() => setFollowUpOpen(false)}
-                className="p-1 hover:bg-[#1c2d5a] rounded-lg text-brand-secondary/80"
+                className="p-1 hover:bg-[#361c5a] rounded-lg text-brand-secondary/80"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -1336,7 +1336,7 @@ export default function WhatsAppChat() {
                   onChange={(e) =>
                     setFollowUpData({ ...followUpData, type: e.target.value })
                   }
-                  className="w-full bg-[#101b3f] border border-[#20346c] text-white rounded-lg p-2.5 outline-none"
+                  className="w-full bg-[#21103f] border border-[#3e206c] text-white rounded-lg p-2.5 outline-none"
                 >
                   <option value="WhatsApp">WhatsApp Message</option>
                   <option value="Call">Phone Call</option>
@@ -1357,7 +1357,7 @@ export default function WhatsAppChat() {
                     onChange={(e) =>
                       setFollowUpData({ ...followUpData, date: e.target.value })
                     }
-                    className="w-full bg-[#101b3f] border border-[#20346c] text-white rounded-lg p-2.5 outline-none"
+                    className="w-full bg-[#21103f] border border-[#3e206c] text-white rounded-lg p-2.5 outline-none"
                   />
                 </div>
                 <div>
@@ -1371,7 +1371,7 @@ export default function WhatsAppChat() {
                     onChange={(e) =>
                       setFollowUpData({ ...followUpData, time: e.target.value })
                     }
-                    className="w-full bg-[#101b3f] border border-[#20346c] text-white rounded-lg p-2.5 outline-none"
+                    className="w-full bg-[#21103f] border border-[#3e206c] text-white rounded-lg p-2.5 outline-none"
                     placeholder="e.g. 11:00 AM"
                   />
                 </div>
@@ -1398,7 +1398,7 @@ export default function WhatsAppChat() {
                             priority: e.target.value,
                           })
                         }
-                        className="text-teal-400 focus:ring-0 bg-transparent border-[#20346c]"
+                        className="text-purple-400 focus:ring-0 bg-transparent border-[#3e206c]"
                       />
                       <span>{p}</span>
                     </label>
@@ -1417,14 +1417,14 @@ export default function WhatsAppChat() {
                   onChange={(e) =>
                     setFollowUpData({ ...followUpData, notes: e.target.value })
                   }
-                  className="w-full bg-[#101b3f] border border-[#20346c] text-white rounded-lg p-2.5 outline-none"
+                  className="w-full bg-[#21103f] border border-[#3e206c] text-white rounded-lg p-2.5 outline-none"
                   placeholder="Task instruction for sales agent..."
                 />
               </div>
 
               <button
                 type="submit"
-                className="w-full bg-teal-500 hover:bg-teal-600 text-white font-bold py-3 px-4 rounded-xl text-xs transition-colors shadow-lg"
+                className="w-full bg-purple-500 hover:bg-purple-600 text-white font-bold py-3 px-4 rounded-xl text-xs transition-colors shadow-lg"
               >
                 Schedule Task
               </button>

@@ -131,7 +131,7 @@ export default function Dashboard() {
         </div>
         <button
           onClick={handleExport}
-          className="flex items-center gap-2 px-4 py-2 bg-teal-600 hover:bg-teal-700 text-brand-primary text-sm font-bold rounded-lg transition-colors"
+          className="flex items-center gap-2 px-4 py-2 bg-purple-600 hover:bg-purple-700 text-brand-primary text-sm font-bold rounded-lg transition-colors"
         >
           <Download className="w-4 h-4" /> Export Data
         </button>
@@ -200,12 +200,12 @@ export default function Dashboard() {
             <div className="text-3xl font-extrabold text-brand-primary mt-1">
               {stats.totalLeads}
             </div>
-            <div className="text-xs font-semibold text-teal-500 flex items-center mt-1">
+            <div className="text-xs font-semibold text-purple-500 flex items-center mt-1">
               Active and tracked clients
             </div>
           </div>
-          <div className="w-12 h-12 rounded-full bg-teal-500/10 flex items-center justify-center">
-            <Users className="w-6 h-6 text-teal-500" />
+          <div className="w-12 h-12 rounded-full bg-purple-500/10 flex items-center justify-center">
+            <Users className="w-6 h-6 text-purple-500" />
           </div>
         </div>
         <div className="bg-brand-light border border-brand-secondary rounded-2xl p-5">
@@ -487,7 +487,7 @@ export default function Dashboard() {
               </h3>
               <button
                 onClick={() => navigate("/performance")}
-                className="text-sm font-bold text-teal-500 hover:text-teal-400 flex items-center gap-1 transition-colors"
+                className="text-sm font-bold text-purple-500 hover:text-purple-400 flex items-center gap-1 transition-colors"
               >
                 View Report <ArrowRight className="w-4 h-4" />
               </button>
@@ -504,7 +504,7 @@ export default function Dashboard() {
                       <div
                         className={`w-10 h-10 rounded-full flex items-center justify-center text-sm font-bold text-brand-light ${
                           index === 0
-                            ? "bg-teal-500"
+                            ? "bg-purple-500"
                             : "bg-brand-secondary/30 text-brand-primary"
                         }`}
                       >
@@ -566,7 +566,7 @@ export default function Dashboard() {
                         act.type.includes("Stage")
                           ? "bg-orange-500/10 text-orange-500"
                           : act.type.includes("Created")
-                            ? "bg-teal-500/10 text-teal-500"
+                            ? "bg-purple-500/10 text-purple-500"
                             : "bg-slate-500/10 text-slate-400"
                       }`}
                     >
