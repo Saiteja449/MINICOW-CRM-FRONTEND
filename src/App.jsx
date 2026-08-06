@@ -79,7 +79,7 @@ export default function App() {
 
   return (
     <RootProvider>
-      <BrowserRouter basename="/crm/in">
+      <BrowserRouter basename="/minicow-crm/in">
         <Routes>
           <Route path="/login" element={<Login />} />
           <Route element={<AppLayout />}>
