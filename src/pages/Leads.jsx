@@ -150,6 +150,7 @@ export default function Leads() {
     "Website Form",
     "Call",
     "Manual Entry",
+    "Mobile App",
   ];
 
   React.useEffect(() => {

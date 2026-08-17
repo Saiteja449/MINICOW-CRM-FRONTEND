@@ -107,6 +107,7 @@ export function getSourceColor(source) {
     return "secondary";
   if (src.includes("referral")) return "success";
   if (src.includes("email")) return "warning";
+  if (src.includes("mobile")) return "primary";
   return "default";
 }
 
