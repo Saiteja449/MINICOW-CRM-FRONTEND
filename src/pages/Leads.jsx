@@ -199,7 +199,9 @@ export default function Leads() {
     );
   }, [leadTypeTab]);
 
-  const totalPages = Math.ceil(totalLeadsCount / rowsPerPage);
+  const isAll = rowsPerPage === "All" || rowsPerPage === "all";
+  const effectiveLimit = isAll ? totalLeadsCount || 1 : Number(rowsPerPage);
+  const totalPages = isAll ? 1 : Math.ceil(totalLeadsCount / effectiveLimit);
 
   const handleOpenAdd = () => {
     setFormFields(defaultFormFields);
@@ -590,33 +592,41 @@ export default function Leads() {
             <select
               value={rowsPerPage}
               onChange={(e) => {
-                setRowsPerPage(Number(e.target.value));
+                const val =
+                  e.target.value === "All" ? "All" : Number(e.target.value);
+                setRowsPerPage(val);
                 setPage(0);
               }}
               className="bg-brand-light border border-brand-secondary rounded px-2 py-1 focus:outline-none focus:border-purple-500"
             >
-              <option value={5}>5</option>
               <option value={10}>10</option>
               <option value={25}>25</option>
+              <option value={50}>50</option>
+              <option value="All">All</option>
             </select>
           </div>
           <div className="flex items-center gap-4 text-sm text-brand-primary/70">
             <span>
-              {totalLeadsCount === 0 ? 0 : page * rowsPerPage + 1}-
-              {Math.min((page + 1) * rowsPerPage, totalLeadsCount)} of{" "}
-              {totalLeadsCount}
+              {totalLeadsCount === 0
+                ? 0
+                : isAll
+                  ? `1-${totalLeadsCount} of ${totalLeadsCount}`
+                  : `${page * effectiveLimit + 1}-${Math.min(
+                      (page + 1) * effectiveLimit,
+                      totalLeadsCount,
+                    )} of ${totalLeadsCount}`}
             </span>
             <div className="flex gap-1">
               <button
                 onClick={() => setPage(Math.max(0, page - 1))}
-                disabled={page === 0}
+                disabled={page === 0 || isAll}
                 className="px-2 py-1 hover:bg-brand-secondary/30 rounded disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 Prev
               </button>
               <button
                 onClick={() => setPage(Math.min(totalPages - 1, page + 1))}
-                disabled={page >= totalPages - 1}
+                disabled={page >= totalPages - 1 || isAll}
                 className="px-2 py-1 hover:bg-brand-secondary/30 rounded disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 Next
